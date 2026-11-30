@@ -1,48 +1,110 @@
 ### Hi! I am Igor Mattos 👋
 
-- 👨‍💻 I'm currently loocking for professional development and new opportunities
-- 📚 I'm currently studying Computer Engineering at UTFPR
-- 💡 I'm a passionate technology and science enthusiast
-- 🌱 I had experience with MYSQL and PostgreSQL in my first job as a Systems Analyst apprentice
-- ☁️ I have experience with cloud computing with AWS, containerization with Docker and Kubernetes and coding with Terraform
-- 🚀 I'm currently learning HTML5, CSS3, JavaScript, TypeScript, Angula, C#, Python
+##### 💻 Computer Engineer | Cloud Computing | Data & Analytics
+
+I'm a Computer Engineer passionate about software engineering, cloud computing, DevOps, data analytics, and technology-driven innovation.
+
+I enjoy exploring different technologies, building solutions, automating processes, and solving real-world problems through technology. I'm continuously seeking professional growth, new challenges, and opportunities to expand my technical knowledge while contributing to meaningful projects.
+
+#### 🚀 About Me
+
+- 🎓 Computer Engineer graduated from UTFPR – Federal University of Technology – Paraná, Cornélio Procópio, Brazil.
+- 💼 Professional background in Data Analyst, ERP Consultant, AI/ML Developer and Systems Analyst.
+- ☁️ Cloud computing experience with Amazon Web Services (AWS) and Google Cloud Platform (GCP).
+- 🐳 Containerization and orchestration with Docker and Kubernetes.
+- ⚙️ Infrastructure as Code (IaC) using Terraform.
+- 🗄️ Relational and NoSQL databases: Microsoft SQL Server, MySQL, PostgreSQL and MongoDB.
+- 📊 Data Analytics and Business Intelligence using Power BI, Looker Studio and Qlik Sense.
+- 📈 Data analytics and warehousing with Google BigQuery.
+- 🌱 Continuously learning and exploring software engineering, cloud architecture, DevOps and data technologies.
+- 💡 Passionate about technology, science, innovation and continuous learning.
+- 🎯 Open to professional opportunities, collaboration and challenging projects.
+
+#### 🛠️ Technologies & Tools
+
+##### Programming Languages & Web Development
+
+<div>
+  <img height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python"/>
+  <img height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript"/>
+  <img height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java"/>
+  <img height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C"/>
+  <img height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++"/>
+  <img height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" alt="C#"/>
+  <img height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5"/>
+  <img height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3"/>
+  <img height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js"/>
+  <img height="35" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React"/>
+  <img height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angular/angular-original.svg" alt="Angular"/>
+</div>
+
+##### Cloud Computing & DevOps
+
+<div>
+  <img height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg" alt="AWS"/>
+  <img height="35" src="https://cdn.simpleicons.org/googlecloud" alt="Google Cloud Platform"/>
+  <img height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker"/>
+  <img height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-original.svg" alt="Kubernetes"/>
+  <img height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg" alt="Terraform"/>
+  <img height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux"/>
+  <img height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" alt="Bash"/>
+</div>
+
+##### Databases
+
+<div>
+  <img height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="Microsoft SQL Server"/>
+  <img height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL"/>
+  <img height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL"/>
+  <img height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB"/>
+  <img height="35" src="https://cdn.simpleicons.org/googlebigquery" alt="Google BigQuery"/>
+</div>
+
+##### Data Analytics, Business Intelligence & Reporting
+
+<div>
+  <img height="35" width="40" src="https://raw.githubusercontent.com/microsoft/PowerBI-Icons/main/SVG/Power-BI.svg" alt="Microsoft Power BI"/>
+  <img height="35" src="https://cdn.simpleicons.org/looker" alt="Looker"/>
+  <img height="35" src="https://cdn.simpleicons.org/qlik" alt="Qlik Sense"/>
+  <img height="35" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-original.svg" alt="SSRS Report Designer"/>
+</div>
+
+##### Development Tools & Version Control
+
+<div>
+  <img height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git"/>
+  <img height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub"/>
+  <img height="35" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" alt="Postman"/>
+</div>
+
+#### 📈 GitHub Statistics
 
 <div align="center">
-<a href="https://github.com/igormatt0s">
-<img height="160em" src="https://github-readme-stats.vercel.app/api?username=igormatt0s&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
-<img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=igormatt0s&layout=compact&langs_count=8&theme=dark"/></a>
+  <a href="https://github.com/igormatt0s">
+    <img height="160em" src="https://github-readme-stats.vercel.app/api?username=igormatt0s&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
+    <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=igormatt0s&layout=compact&langs_count=8&theme=dark"/>
+  </a>
 </div>
-   
-<div style="display: inline_block"><br>
-  <img align="right" heigt="170" width="170" src="https://user-images.githubusercontent.com/101291190/192128452-50281f67-0dfe-40a2-a7b5-d8c89c8652f1.gif">
-  
-  <img align="center" alt="Igor-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Igor-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Igor-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Igor-Node.Js" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original-wordmark.svg">
-   <img align="center" alt="Igor-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="Igor-C" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg">
-  <img align="center" alt="Igor-C++" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg">
-  <img align="center" alt="Igor-Java" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg">
-  <img align="center" alt="Igor-AWS" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg">
-  <img align="center" alt="Igor-Docker" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-plain.svg">
-  <img align="center" alt="Igor-Postman" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg">
-  <img align="center" alt="Igor-Git" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg">
-  <img align="center" alt="Igor-MySQL" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg">
-  <img align="center" alt="Igor-PostgreSQL" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg">
-  <img align="center" alt="Igor-MongoDB" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg">
-  
+
+#### 📫 Let's Connect!
+
+<div>
+   <a href = "mailto:yigor88mattos@gmail.com">
+      <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank">
+   </a>
+   <a href="https://www.linkedin.com/in/igor-araujo-de-mattos-765a931a6/" target="_blank">
+      <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank">
+   </a>
+   <a href="https://discord.gg/mrxNVfXG" target="_blank">
+      <img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" target="_blank">
+   </a>
+   <a href="https://t.me/Igor0505" target="_blank">
+      <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" target="_blank">
+   </a>
 </div>
-  
-  ##
-  
-<div> 
-   <a href = "mailto:yigor88mattos@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=black" target="_blank"></a>
-   <a href="https://www.linkedin.com/in/igor-araujo-de-mattos-765a931a6/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-   <a href="https://www.instagram.com/igormatt0s/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-   <a href="https://discord.gg/mrxNVfXG" target="_blank"><img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" target="_blank"></a>
-   <a href="https://t.me/Igor0505" target="_blank"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" target="_blank"></a>
-  
-  ![Snake animation](https://github.com/igormatt0s/igormatt0s/blob/output/github-contribution-grid-snake.svg)
- 
+
+---
+
+<div align="center">
+  <img src="https://github.com/igormatt0s/igormatt0s/blob/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake Animation"/>
 </div>
